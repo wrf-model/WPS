@@ -36,7 +36,7 @@ Code | Code |   1  |   2  | Name     |  Units   | Description                   
 #   http://rda.ucar.edu/datasets/ds131.1/   
 #   http://www.esrl.noaa.gov/psd/data/20thC_Rean/
 #
-#  Need to download 2 files, a 3d pressure file and a suface flux file. Note that as for most
+#  Need to download 2 files, a 3d pressure file and a surface flux file. Note that as for most
 #  reanalysis data sets the soil variables are 6-hour forecasts.
 #
 #  The Vtable has been tested on the NCAR TCRP files. Modifications may be required for other sources

@@ -858,7 +858,7 @@ module proc_point_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
    ! Name: have_processed_tile
    !
-   ! Purpose: This funtion returns .true. if the tile of data for 
+   ! Purpose: This function returns .true. if the tile of data for
    !   the specified field has already been processed, and .false. otherwise.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
    function have_processed_tile(xlat, xlon, fieldname, ilevel)

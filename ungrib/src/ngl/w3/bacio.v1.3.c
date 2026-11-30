@@ -1,4 +1,4 @@
-/* Fortran-callable routines to read and write characther (ba_cio) and */
+/* Fortran-callable routines to read and write character (ba_cio) and */
 /*   numeric (banio) data byte addressably                            */
 /* Robert Grumbine  16 March 1998 */
 /*  v1.1: Put diagnostic output under control of define VERBOSE or QUIET */

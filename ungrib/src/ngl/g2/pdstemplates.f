@@ -425,7 +425,7 @@
 !     nummap   - Number of entries in the Template
 !     map()    - An array containing the number of octets that each 
 !                template entry occupies when packed up into the PDS.
-!     needext  - Logical variable indicating whether the Product Defintion
+!     needext  - Logical variable indicating whether the Product Definition
 !                Template has to be extended.  
 !     ierr     - Error return code.
 !                0 = no error

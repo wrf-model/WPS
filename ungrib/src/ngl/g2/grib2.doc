@@ -106,7 +106,7 @@ argument usage for the routines mentioned above.
 Subroutine GETGB2 can be used to extract a specified field from a file
 containing many GRIB2 messages.  GETGB2 searches an index to find the 
 location of the user specified field.  The index can be supplied from a
-seperate GRIB2 index file, or it can be generated internally.
+separate GRIB2 index file, or it can be generated internally.
 
 The GRIB2 file ( and the index file, if supplied ) must be opened with
 a call to subroutine BAOPEN prior to the call to GETGB2.
@@ -205,8 +205,8 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !                listsec0(2)=GRIB Edition Number (currently 2)
 !     listsec1 - Contains information needed for GRIB Identification Section 1.
 !                Must be dimensioned >= 13.
-!                listsec1(1)=Id of orginating centre (Common Code Table C-1)
-!                listsec1(2)=Id of orginating sub-centre (local table)
+!                listsec1(1)=Id of originating centre (Common Code Table C-1)
+!                listsec1(2)=Id of originating sub-centre (local table)
 !                listsec1(3)=GRIB Master Tables Version Number (Code Table 1.0)
 !                listsec1(4)=GRIB Local Tables Version Number (Code Table 1.1)
 !                listsec1(5)=Significance of Reference Time (Code Table 1.2)
@@ -312,7 +312,7 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !     igdstmpl - Contains the data values for the specified Grid Definition
 !                Template ( NN=igds(5) ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Grid
-!                Defintion Template 3.NN
+!                Definition Template 3.NN
 !   igdstmplen - Max dimension of igdstmpl()
 !     ideflist - (Used if igds(3) .ne. 0)  This array contains the
 !                number of grid points contained in each row ( or column )
@@ -373,9 +373,9 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !     ipdstmpl - Contains the data values for the specified Product Definition
 !                Template ( N=ipdsnum ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Product
-!                Defintion Template 4.N
+!                Definition Template 4.N
 !   ipdstmplen - Max dimension of ipdstmpl()
-!     coordlist- Array containg floating point values intended to document
+!     coordlist- Array containing floating point values intended to document
 !                the vertical discretisation associated to model data
 !                on hybrid coordinate vertical levels.
 !     numcoord - number of values in array coordlist.
@@ -500,8 +500,8 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !                listsec0(3)=Length of GRIB message
 !     listsec1 - Contains information read from GRIB Identification Section 1.
 !                Must be dimensioned >= 13.
-!                listsec1(1)=Id of orginating centre (Common Code Table C-1)
-!                listsec1(2)=Id of orginating sub-centre (local table)
+!                listsec1(1)=Id of originating centre (Common Code Table C-1)
+!                listsec1(2)=Id of originating sub-centre (local table)
 !                listsec1(3)=GRIB Master Tables Version Number (Code Table 1.0)
 !                listsec1(4)=GRIB Local Tables Version Number 
 !                listsec1(5)=Significance of Reference Time (Code Table 1.1)
@@ -689,11 +689,11 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%igdtmpl() = Contains the data values for the specified Grid 
 !                         Definition Template ( NN=gfld%igdtnum ).  Each 
 !                         element of this integer array contains an entry (in 
-!                         the order specified) of Grid Defintion Template 3.NN
+!                         the order specified) of Grid Definition Template 3.NN
 !                         This element is actually a pointer to an array
 !                         that holds the data.
 !        gfld%igdtlen = Number of elements in gfld%igdtmpl().  i.e. number of
-!                       entries in Grid Defintion Template 3.NN  
+!                       entries in Grid Definition Template 3.NN
 !                       ( NN=gfld%igdtnum ).
 !        gfld%list_opt() = (Used if gfld%numoct_opt .ne. 0)  This array 
 !                          contains the number of grid points contained in 
@@ -709,11 +709,11 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%ipdtmpl() = Contains the data values for the specified Product 
 !                         Definition Template ( N=gfdl%ipdtnum ).  Each element
 !                         of this integer array contains an entry (in the 
-!                         order specified) of Product Defintion Template 4.N.
+!                         order specified) of Product Definition Template 4.N.
 !                         This element is actually a pointer to an array
 !                         that holds the data.
 !        gfld%ipdtlen = Number of elements in gfld%ipdtmpl().  i.e. number of
-!                       entries in Product Defintion Template 4.N  
+!                       entries in Product Definition Template 4.N
 !                       ( N=gfdl%ipdtnum ).
 !        gfld%coord_list() = Real array containing floating point values 
 !                            intended to document the vertical discretisation
@@ -728,7 +728,7 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%idrtmpl() = Contains the data values for the specified Data 
 !                         Representation Template ( N=gfld%idrtnum ).  Each 
 !                         element of this integer array contains an entry 
-!                         (in the order specified) of Product Defintion 
+!                         (in the order specified) of Product Definition
 !                         Template 5.N.
 !                         This element is actually a pointer to an array
 !                         that holds the data.
@@ -858,11 +858,11 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%igdtmpl() = Contains the data values for the specified Grid 
 !                         Definition Template ( NN=gfld%igdtnum ).  Each 
 !                         element of this integer array contains an entry (in 
-!                         the order specified) of Grid Defintion Template 3.NN
+!                         the order specified) of Grid Definition Template 3.NN
 !                         This element is actually a pointer to an array
 !                         that holds the data.
 !        gfld%igdtlen = Number of elements in gfld%igdtmpl().  i.e. number of
-!                       entries in Grid Defintion Template 3.NN  
+!                       entries in Grid Definition Template 3.NN
 !                       ( NN=gfld%igdtnum ).
 !        gfld%list_opt() = (Used if gfld%numoct_opt .ne. 0)  This array 
 !                          contains the number of grid points contained in 
@@ -878,11 +878,11 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%ipdtmpl() = Contains the data values for the specified Product 
 !                         Definition Template ( N=gfdl%ipdtnum ).  Each element
 !                         of this integer array contains an entry (in the 
-!                         order specified) of Product Defintion Template 4.N.
+!                         order specified) of Product Definition Template 4.N.
 !                         This element is actually a pointer to an array
 !                         that holds the data.
 !        gfld%ipdtlen = Number of elements in gfld%ipdtmpl().  i.e. number of
-!                       entries in Product Defintion Template 4.N  
+!                       entries in Product Definition Template 4.N
 !                       ( N=gfdl%ipdtnum ).
 !        gfld%coord_list() = Real array containing floating point values 
 !                            intended to document the vertical discretisation
@@ -897,7 +897,7 @@ http://www.nws.noaa.gov/tdl/iwt/grib2/frameset_grib2.htm.
 !        gfld%idrtmpl() = Contains the data values for the specified Data 
 !                         Representation Template ( N=gfld%idrtnum ).  Each 
 !                         element of this integer array contains an entry 
-!                         (in the order specified) of Product Defintion 
+!                         (in the order specified) of Product Definition
 !                         Template 5.N.
 !                         This element is actually a pointer to an array
 !                         that holds the data.
@@ -951,7 +951,7 @@ C   TO GET THE INDEX BUFFER (I.E. TABLE OF CONTENTS) FOR THE GRIB FILE.
 C   FIND IN THE INDEX BUFFER A REFERENCE TO THE GRIB FIELD REQUESTED.
 C   THE GRIB FIELD REQUEST SPECIFIES THE NUMBER OF FIELDS TO SKIP
 C   AND THE UNPACKED IDENTIFICATION SECTION, GRID DEFINITION TEMPLATE AND
-C   PRODUCT DEFINTION SECTION PARAMETERS.  (A REQUESTED PARAMETER
+C   PRODUCT DEFINITION SECTION PARAMETERS.  (A REQUESTED PARAMETER
 C   OF -9999 MEANS TO ALLOW ANY VALUE OF THIS PARAMETER TO BE FOUND.)
 C   IF THE REQUESTED GRIB FIELD IS FOUND, THEN IT IS READ FROM THE
 C   GRIB FILE AND UNPACKED.  ITS NUMBER IS RETURNED ALONG WITH
@@ -1120,11 +1120,11 @@ C        gfld%igdtnum = Grid Definition Template Number (Code Table 3.1)
 C        gfld%igdtmpl() = Contains the data values for the specified Grid
 C                         Definition Template ( NN=gfld%igdtnum ).  Each
 C                         element of this integer array contains an entry (in
-C                         the order specified) of Grid Defintion Template 3.NN
+C                         the order specified) of Grid Definition Template 3.NN
 C                         This element is actually a pointer to an array
 C                         that holds the data.
 C        gfld%igdtlen = Number of elements in gfld%igdtmpl().  i.e. number of
-C                       entries in Grid Defintion Template 3.NN
+C                       entries in Grid Definition Template 3.NN
 C                       ( NN=gfld%igdtnum ).
 C        gfld%list_opt() = (Used if gfld%numoct_opt .ne. 0)  This array
 C                          contains the number of grid points contained in
@@ -1140,11 +1140,11 @@ C        gfdl%ipdtnum = Product Definition Template Number (see Code Table 4.0)
 C        gfld%ipdtmpl() = Contains the data values for the specified Product
 C                         Definition Template ( N=gfdl%ipdtnum ).  Each element
 C                         of this integer array contains an entry (in the
-C                         order specified) of Product Defintion Template 4.N.
+C                         order specified) of Product Definition Template 4.N.
 C                         This element is actually a pointer to an array
 C                         that holds the data.
 C        gfld%ipdtlen = Number of elements in gfld%ipdtmpl().  i.e. number of
-C                       entries in Product Defintion Template 4.N
+C                       entries in Product Definition Template 4.N
 C                       ( N=gfdl%ipdtnum ).
 C        gfld%coord_list() = Real array containing floating point values
 C                            intended to document the vertical discretisation
@@ -1159,7 +1159,7 @@ C                       ( see Code Table 5.0)
 C        gfld%idrtmpl() = Contains the data values for the specified Data
 C                         Representation Template ( N=gfld%idrtnum ).  Each
 C                         element of this integer array contains an entry
-C                         (in the order specified) of Product Defintion
+C                         (in the order specified) of Product Definition
 C                         Template 5.N.
 C                         This element is actually a pointer to an array
 C                         that holds the data.

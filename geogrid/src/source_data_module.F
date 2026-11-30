@@ -1869,7 +1869,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_missing_value
    !
-   ! Pupose: Return the value used in the source data to indicate missing data.
+   ! Purpose: Return the value used in the source data to indicate missing data.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_missing_value(fieldnm, ilevel, rmissing, istatus)
  
@@ -1906,7 +1906,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_source_units
    !
-   ! Pupose: Return a string giving the units of the specified source data.
+   ! Purpose: Return a string giving the units of the specified source data.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_source_units(fieldnm, ilevel, cunits, istatus)
  
@@ -1943,7 +1943,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_source_descr
    !
-   ! Pupose: Return a string giving a description of the specified source data.
+   ! Purpose: Return a string giving a description of the specified source data.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_source_descr(fieldnm, ilevel, descr, istatus)
  
@@ -1980,7 +1980,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_missing_fill_value
    !
-   ! Pupose: Return the value to fill missing points with.
+   ! Purpose: Return the value to fill missing points with.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_missing_fill_value(fieldnm, rmissing, istatus)
  
@@ -2015,7 +2015,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_halt_on_missing
    !
-   ! Pupose: Returns 1 if the program should halt upon encountering a missing 
+   ! Purpose: Returns 1 if the program should halt upon encountering a missing
    !   value in the final output field, and 0 otherwise.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_halt_on_missing(fieldnm, halt, istatus)
@@ -2048,7 +2048,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_masked_value
    !
-   ! Pupose: If the field is to be masked by the landmask, returns 0 if the field
+   ! Purpose: If the field is to be masked by the landmask, returns 0 if the field
    !   is masked over water and 1 if the field is masked over land. If no mask is
    !   to be applied, -1 is returned.
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -2499,7 +2499,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_output_stagger
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_output_stagger(fieldnm, istagger, istatus)
  
@@ -2544,7 +2544,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_subgrid_dim_name
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_subgrid_dim_name(nest_num, field_name, dimnames, &
                                    sub_x, sub_y, is_subgrid_var, istatus)
@@ -2622,7 +2622,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_interp_option
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_interp_option(fieldnm, ilevel, interp_opt, istatus)
    
@@ -2657,7 +2657,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_gcel_threshold
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_gcell_threshold(interp_opt, threshold, istatus)
    
@@ -2706,7 +2706,7 @@ module source_data_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_smooth_option
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_smooth_option(fieldnm, smooth_opt, smooth_passes, istatus)
  

@@ -2,7 +2,7 @@
               Listing of Vtables
 
 Vtable.AFWAICE             U.S. Air Force Weather Agency ice fields.
-Vtable.AGRMETSNOW          U.S. Air Force Weather Agency Agricultural Meteorology fields (not publically available)
+Vtable.AGRMETSNOW          U.S. Air Force Weather Agency Agricultural Meteorology fields (not publicly available)
 Vtable.AGRMETSOIL 
 Vtable.AGRMETSOIL2 
 Vtable.AGRWRF

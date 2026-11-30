@@ -35,7 +35,7 @@
 !     igdstmpl - Contains the data values for the specified Grid Definition
 !                Template ( NN=igds(5) ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Grid
-!                Defintion Template 3.NN
+!                Definition Template 3.NN
 !   igdstmplen - Max dimension of igdstmpl()
 !     ideflist - (Used if igds(3) .ne. 0)  This array contains the
 !                number of grid points contained in each row ( or column )
@@ -85,7 +85,7 @@
          if(cgrib(i)/=grib(i:i)) then
             print *,'addgrid: GRIB not found in given message.'
             print *,'addgrid: Call to routine gribcreate required',
-     &           ' to initialize GRIB messge.'
+     &           ' to initialize GRIB message.'
  10         format('"',4A1,'" /= "GRIB"')
             print 10,cgrib(1:4)
             ierr=1

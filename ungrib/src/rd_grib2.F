@@ -118,7 +118,7 @@ C  SET ARGUMENTS
       if (ios.eq.0) then 
       VERSION: do
 
-         ! Search opend file for the next GRIB2 messege (record).
+         ! Search opened file for the next GRIB2 message (record).
          call skgb(junit,iseek,msk1,lskip,lgrib)
 
          ! Check for EOF, or problem
@@ -160,7 +160,7 @@ C  SET ARGUMENTS
               exit VERSION
          endif
          
-         ! Additional print statments for developer.
+         ! Additional print statements for developer.
 !MGD         if ( debug_level .GT. 100 ) then
 !MGD     print *,'G2 SECTION 0: ',(listsec0(j),j=1,3)
 !MGD         print *,'G2 SECTION 1: ',(listsec1(j),j=1,13)
@@ -204,7 +204,7 @@ C  SET ARGUMENTS
 	       fcst = gfld%ipdtmpl(9) * 24.
 	     else
                call mprintf(.true.,ERROR,
-     &           "Time unit in ipdtmpl(8), %i is not suported",
+     &           "Time unit in ipdtmpl(8), %i is not supported",
      &            newline=.true.,i1=gfld%ipdtmpl(8))
 	     endif
 	   else
@@ -802,8 +802,8 @@ C  SET ARGUMENTS
               else
                  ! If we are here then the Vtable contains a level code
                  ! which we cannot handle. Write an info message and skip it.
-                 call mprintf(.true.,INFORM,"Rd_grib2 does not know abou
-     &t level code %i (field = %s). Skipping this field. If you want thi
+                 call mprintf(.true.,INFORM,"Rd_grib2 does not know about
+     &t level code %i (field = %s). Skipping this field. If you want this
      &s level, rd_grib2.F must be modified", i1 = gfld%ipdtmpl(10),
      & s1 =  my_field )
                  cycle MATCH_LOOP
@@ -985,7 +985,7 @@ C  SET ARGUMENTS
       CALL BAOPENR(junit,gribflnm,IOS)
       if (ios.eq.0) then 
 
-         ! Search opend file for the next GRIB2 messege (record).
+         ! Search opened file for the next GRIB2 message (record).
          call skgb(junit,iseek,msk1,lskip,lgrib)
 
          ! Check for EOF, or problem

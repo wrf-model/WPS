@@ -5,7 +5,7 @@
 !   PRGMMR: Gilbert          ORG: W/NP11    DATE: 2000-06-21
 !
 ! ABSTRACT: This subroutine packs up a data field using a complex
-!   packing algorithm as defined in the GRIB2 documention.  It
+!   packing algorithm as defined in the GRIB2 documentation.  It
 !   supports GRIB2 complex packing templates with or without
 !   spatial differences (i.e. DRTs 5.2 and 5.3).
 !   It also fills in GRIB2 Data Representation Template 5.2 or 5.3 
@@ -133,7 +133,7 @@ c     rmin=huge(rmin)
 !  Allocate work arrays:
 !  Note: -ifldmiss(j),j=1,ndpts is a map of original field indicating 
 !         which of the original data values
-!         are primary missing (1), sencondary missing (2) or non-missing (0).
+!         are primary missing (1), secondary missing (2) or non-missing (0).
 !        -jfld(j),j=1,nonmiss is a subarray of just the non-missing values from
 !         the original field.
 !
@@ -387,7 +387,7 @@ c     rmin=huge(rmin)
         if (igmax.ne.0) then
            temp=i1log2(igmax)
            nbitsgref=ceiling(temp)
-           ! restet the ref values of any "missing only" groups.
+           ! reset the ref values of any "missing only" groups.
            mtemp=2**nbitsgref
            do j=1,ngroups
                if (gref(j).eq.-1) gref(j)=mtemp-1

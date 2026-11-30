@@ -366,7 +366,7 @@ C$$$
               if ( kgds71(7).lt.0 ) kgds71(7)=360000+kgds71(7)
               if ( kgds71(9).lt.0 ) kgds71(9)=360000+kgds71(9)
               if ( kgds71(18).lt.0 ) kgds71(18)=360000+kgds71(18)
-           elseif ( kgds71(3).eq.4 ) then     ! Guassian lat/lon
+           elseif ( kgds71(3).eq.4 ) then     ! Gaussian lat/lon
               if ( kgds71(7).lt.0 ) kgds71(7)=360000+kgds71(7)
               if ( kgds71(10).lt.0 ) kgds71(10)=360000+kgds71(10)
            elseif ( kgds71(3).eq.5 ) then     ! polar stereographic

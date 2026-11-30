@@ -236,7 +236,7 @@ end program g2print
       if (ios.eq.0) then 
       VERSION: do
 
-         ! Search opend file for the next GRIB2 messege (record).
+         ! Search opened file for the next GRIB2 message (record).
       if (verbose) write(6,*) 'calling skgb'
          call skgb(junit,iseek,msk1,lskip,lgrib)
 
@@ -279,7 +279,7 @@ end program g2print
               exit VERSION
          endif
          
-         ! Additional print statments for developer.
+         ! Additional print statements for developer.
          if (verbose) then
            print *,'G2 SECTION 0: ',(listsec0(j),j=1,3)
            print *,'G2 SECTION 1: ',(listsec1(j),j=1,13)
@@ -1053,7 +1053,7 @@ end program g2print
 !     write(6,*) 'ios = ',ios
       if (ios.eq.0) then 
 
-         ! Search opend file for the next GRIB2 messege (record).
+         ! Search opened file for the next GRIB2 message (record).
          call skgb(junit,iseek,msk1,lskip,lgrib)
 
          ! Check for EOF, or problem

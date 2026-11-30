@@ -1726,7 +1726,7 @@ integer, parameter :: BDR_WIDTH = 3
 
                   ! The u_field and v_field are used later by calling code to
                   ! determine which fields represent the x- and y-components of
-                  ! horizonal wind velocity for the purposes of wind rotation
+                  ! horizontal wind velocity for the purposes of wind rotation
                   if (trim(mpas_field % name) == 'uReconstructZonal') then
                      call dup(field_to_store, u_field)
                   end if
@@ -2992,7 +2992,7 @@ integer, parameter :: BDR_WIDTH = 3
 
             call mprintf(.true.,INFORM,'Going to create the field %s',s1=fieldname(idx))
 
-            ! Intialize more fields in storage structure
+            ! Initialize more fields in storage structure
             field%header%field = fieldname(idx)
             call get_z_dim_name(fieldname(idx),field%header%vertical_coord)
             field%map%stagger = output_stagger(idx)

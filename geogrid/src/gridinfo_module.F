@@ -533,7 +533,7 @@ module gridinfo_module
          ! C grid does not support the rotated lat/lon projection
          call mprintf((iproj_type == PROJ_ROTLL), ERROR, &
                       'Rotated lat/lon projection is not supported for the ARW core. '// &
-                      'Valid projecitons are "lambert", "mercator", "polar", and "lat-lon".')
+                      'Valid projections are "lambert", "mercator", "polar", and "lat-lon".')
 
          ! Check that nests have an acceptable number of grid points in each dimension
          do i=2,n_domains

@@ -26,7 +26,7 @@ subroutine rrpr(hstart, ntimes, interval, nlvl, maxlvl, plvl, &
 ! NTIMES:  Number of time periods to process
   integer :: ntimes
 
-! INTERVAL:  Time inteval (seconds) of time periods to process.
+! INTERVAL:  Time interval (seconds) of time periods to process.
   integer :: interval
 
 ! NLVL:  The number of levels in the stored data.
@@ -1364,7 +1364,7 @@ end subroutine fix_gfs_rh
 
 
 subroutine fix_ruc_soilm (ix, jx)
-! This routine adds residual soil moisture if initialized fron RUC
+! This routine adds residual soil moisture if initialized from RUC
   use storage_module
   implicit none
   integer :: ix, jx, i, j

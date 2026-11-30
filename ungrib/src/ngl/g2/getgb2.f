@@ -12,7 +12,7 @@ C   TO GET THE INDEX BUFFER (I.E. TABLE OF CONTENTS) FOR THE GRIB FILE.
 C   FIND IN THE INDEX BUFFER A REFERENCE TO THE GRIB FIELD REQUESTED.
 C   THE GRIB FIELD REQUEST SPECIFIES THE NUMBER OF FIELDS TO SKIP
 C   AND THE UNPACKED IDENTIFICATION SECTION, GRID DEFINITION TEMPLATE AND
-C   PRODUCT DEFINTION SECTION PARAMETERS.  (A REQUESTED PARAMETER
+C   PRODUCT DEFINITION SECTION PARAMETERS.  (A REQUESTED PARAMETER
 C   OF -9999 MEANS TO ALLOW ANY VALUE OF THIS PARAMETER TO BE FOUND.)
 C   IF THE REQUESTED GRIB FIELD IS FOUND, THEN IT IS READ FROM THE
 C   GRIB FILE AND UNPACKED.  ITS NUMBER IS RETURNED ALONG WITH
@@ -185,11 +185,11 @@ C        gfld%igdtnum = Grid Definition Template Number (Code Table 3.1)
 C        gfld%igdtmpl() = Contains the data values for the specified Grid
 C                         Definition Template ( NN=gfld%igdtnum ).  Each
 C                         element of this integer array contains an entry (in
-C                         the order specified) of Grid Defintion Template 3.NN
+C                         the order specified) of Grid Definition Template 3.NN
 C                         This element is actually a pointer to an array
 C                         that holds the data.
 C        gfld%igdtlen = Number of elements in gfld%igdtmpl().  i.e. number of
-C                       entries in Grid Defintion Template 3.NN
+C                       entries in Grid Definition Template 3.NN
 C                       ( NN=gfld%igdtnum ).
 C        gfld%list_opt() = (Used if gfld%numoct_opt .ne. 0)  This array
 C                          contains the number of grid points contained in
@@ -205,11 +205,11 @@ C        gfdl%ipdtnum = Product Definition Template Number (see Code Table 4.0)
 C        gfld%ipdtmpl() = Contains the data values for the specified Product
 C                         Definition Template ( N=gfdl%ipdtnum ).  Each element
 C                         of this integer array contains an entry (in the
-C                         order specified) of Product Defintion Template 4.N.
+C                         order specified) of Product Definition Template 4.N.
 C                         This element is actually a pointer to an array
 C                         that holds the data.
 C        gfld%ipdtlen = Number of elements in gfld%ipdtmpl().  i.e. number of
-C                       entries in Product Defintion Template 4.N
+C                       entries in Product Definition Template 4.N
 C                       ( N=gfdl%ipdtnum ).
 C        gfld%coord_list() = Real array containing floating point values
 C                            intended to document the vertical discretisation
@@ -227,7 +227,7 @@ C                       ( see Code Table 5.0)
 C        gfld%idrtmpl() = Contains the data values for the specified Data
 C                         Representation Template ( N=gfld%idrtnum ).  Each
 C                         element of this integer array contains an entry
-C                         (in the order specified) of Product Defintion
+C                         (in the order specified) of Product Definition
 C                         Template 5.N.
 C                         This element is actually a pointer to an array
 C                         that holds the data.
