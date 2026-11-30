@@ -59,7 +59,7 @@
       if ( ctemp.ne.grib ) then
         print *,'addlocal: GRIB not found in given message.'
         print *,'addlocal: Call to routine gribcreate required',
-     &          ' to initialize GRIB messge.'
+     &          ' to initialize GRIB message.'
         ierr=1
         return
       endif

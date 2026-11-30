@@ -34,9 +34,9 @@
 !     ipdstmpl - Contains the data values for the specified Product Definition
 !                Template ( N=ipdsnum ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Product
-!                Defintion Template 4.N
+!                Definition Template 4.N
 !   ipdstmplen - Max dimension of ipdstmpl()
-!     coordlist- Array containg floating point values intended to document
+!     coordlist- Array containing floating point values intended to document
 !                the vertical discretisation associated to model data
 !                on hybrid coordinate vertical levels.
 !     numcoord - number of values in array coordlist.
@@ -128,7 +128,7 @@
       if ( ctemp.ne.grib ) then
         print *,'addfield: GRIB not found in given message.'
         print *,'addfield: Call to routine gribcreate required',
-     &          ' to initialize GRIB messge.'
+     &          ' to initialize GRIB message.'
         ierr=1
         return
       endif
@@ -306,13 +306,13 @@
         call simpack(pfld,ndpts,idrstmpl,cpack,lcpack)
       elseif (idrsnum.eq.2.or.idrsnum.eq.3) then      !  Complex Packing
         call cmplxpack(pfld,ndpts,idrsnum,idrstmpl,cpack,lcpack)
-      elseif (idrsnum.eq.50) then      !  Sperical Harmonic Simple Packing
+      elseif (idrsnum.eq.50) then      !  Spherical Harmonic Simple Packing
         call simpack(pfld(2),ndpts-1,idrstmpl,cpack,lcpack)
         call mkieee(real(pfld(1)),re00,1)  ! ensure RE(0,0) value is IEEE format
         !call gbyte(re00,idrstmpl(5),0,32)
         ire00=transfer(re00,ire00)
         idrstmpl(5)=ire00
-      elseif (idrsnum.eq.51) then      !  Sperical Harmonic Complex Packing
+      elseif (idrsnum.eq.51) then      !  Spherical Harmonic Complex Packing
            call getpoly(cgrib(lpos3),lensec3,jj,kk,mm)
            if (jj.ne.0 .AND. kk.ne.0 .AND. mm.ne.0) then
              call specpack(pfld,ndpts,jj,kk,mm,idrstmpl,cpack,lcpack)
@@ -440,7 +440,7 @@
       endif
       !
       !   Calculate length of section 6 and store it in octets
-      !   1-4 of section 6.  Pad to end of octect, if necessary.
+      !   1-4 of section 6.  Pad to end of octet, if necessary.
       !
       left=8-mod(iofst,8)
       if (left.ne.8) then

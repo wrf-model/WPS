@@ -249,7 +249,7 @@ module interp_module
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    ! Name: get_search_depth
    !
-   ! Pupose:
+   ! Purpose:
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
    subroutine get_search_depth(interp_opt, depth, istatus)
    
@@ -689,7 +689,7 @@ module interp_module
       end if
 
       if (present(mask_array) .and. present(maskval) .and. present(mask_relational)) then
-         ! we determine which maskval is useable by... if the symbol > is found, then only 
+         ! we determine which maskval is usable by... if the symbol > is found, then only
          !    values less than 'maskval' can be used and if the symbol < is found,  
          !    then only the values greater than 'maskval' can be used.
          if (mask_relational == '>') then
@@ -808,7 +808,7 @@ module interp_module
       end if
 
       if (present(mask_array) .and. present(maskval) .and. present(mask_relational)) then 
-         ! we determine which maskval is useable by... if the symbol > is found, then only 
+         ! we determine which maskval is usable by... if the symbol > is found, then only
          !    values less than 'maskval' can be used and if the symbol < is found,  
          !    then only the values greater than 'maskval' can be used.
          if (mask_relational == '>') then
@@ -1097,7 +1097,7 @@ module interp_module
   
       ! If we have a missing value, try the next interpolation method in the sequence
       if (present(mask_array) .and. present(maskval) .and. present(mask_relational)) then
-         ! we determine which maskval is useable by... if the symbol > is found, then only 
+         ! we determine which maskval is usable by... if the symbol > is found, then only
          !    values less than 'maskval' can be used and if the symbol < is found,  
          !    then only the values greater than 'maskval' can be used.
          if (mask_relational == '>' ) then                 

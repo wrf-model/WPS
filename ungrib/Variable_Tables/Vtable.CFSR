@@ -35,7 +35,7 @@ Param| Type |Level1|Level2| Name     | Units   | Description                    
 #  Grib2 0.5 degree 3-d files have 37 p-levels (1000 - 1 hPa) plus slp. (10 of the levels are above 100 hPa).
 #
 #  Prior to April 2011, need to download 2 files, a 3d pressure file (pgbh06.gdas.yyyymmddhh.grb2) and 
-#  a suface flux file (flxf06.gdas.yyyymmddhh.grb2). Each file contains a 6-h forecast. 
+#  a surface flux file (flxf06.gdas.yyyymmddhh.grb2). Each file contains a 6-h forecast.
 #  To start at 00 UTC, use the 18 UTC file from the previous day. 
 #  Note that 00 hour files (distributed by NCDC) are not analyses and should not be used. 
 #  V1 surface files have the name flxf06.gdas.yyyymmddhh.grb2

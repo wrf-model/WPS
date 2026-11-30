@@ -206,7 +206,7 @@ program plotgrids
       ! C grid does not support the rotated lat/lon projection
       if (iproj_type == PROJ_ROTLL) then
          write(6,*) 'Rotated lat/lon projection is not supported for the ARW core. '// &
-                    'Valid projecitons are "lambert", "mercator", and "polar".'
+                    'Valid projections are "lambert", "mercator", and "polar".'
          stop
       end if
 
@@ -408,7 +408,7 @@ SUBROUTINE plot_e_grid ( rlat0d , rlon0d , dphd , dlmd, &
 !  4 May 2005  NCAR/DTC Meral DEMIRTAS  
 !    - An include file (plot_inc) is added to get
 !    Domain size: IM,JM
-!    Central latitute and longnitute: RLAT0D,RLON0D
+!    Central latitude and longnitute: RLAT0D,RLON0D
 !    Horizontal resolution: DPHD, DLMD
 
 !  Feb 2007 NCAR/MMM
@@ -665,7 +665,7 @@ SUBROUTINE mapbkg_egrid ( imt,jm,ilowl,jlowl,ngpwe,ngpsn,&
 
    CALL setusv('LW',1000)
 
-   !  Put on a quicky description.
+   !  Put on a quickie description.
 
    WRITE ( string , FMT = '("E-GRID E_WE = ",I4,", E_SN = ",I4 , &
                             &", DX = ",F6.4,", DY = ",F6.4 , &
@@ -697,7 +697,7 @@ SUBROUTINE mapbkg_egrid ( imt,jm,ilowl,jlowl,ngpwe,ngpsn,&
 
    CALL frame
 
-   !  Close workstation and NCAR Grpahics.
+   !  Close workstation and NCAR Graphics.
 
    CALL gclwk(8)
    CALL clsgks

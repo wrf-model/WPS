@@ -267,7 +267,7 @@ end subroutine parse_args
 ! wgrib has more complete NCEP tables. (look in WRFV3/external/io_grib1/WGRIB)
 !
 !  ptv - parameter table version
-!  centerid - id number ofthe originating center
+!  centerid - id number of the originating center
 !  procid - process id
 !  param - parameter number
 !  subc - sub center

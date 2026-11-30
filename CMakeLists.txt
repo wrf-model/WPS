@@ -20,7 +20,7 @@ list( APPEND CMAKE_MODULE_PATH
       ${PROJECT_SOURCE_DIR}/cmake/modules
       )
 
-# I'd love to be able to do something like this, but this would place a depedency
+# I'd love to be able to do something like this, but this would place a dependency
 # on WRF which would be bad since who would expect the *WRF Preprocessing System*
 # to have a strict dependency on WRF. Silly me
 # if ( DEFINED WRF_DIR )
@@ -132,7 +132,7 @@ endif()
 
 # Find externals now -- this is a little different than normal since we want WRF to 
 # take precedence if it is present on which libraries to use to avoid library splicing
-# rather than finding our external thirdparty libraries first
+# rather than finding our external third-party libraries first
 find_package( ZLIB   REQUIRED )
 find_package( PNG    REQUIRED )
 find_package( Jasper 1.900.1...1.900.29 REQUIRED )

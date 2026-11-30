@@ -91,7 +91,7 @@ C - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
          RETURN
       ENDIF
 C - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-C  READ SECTIONS 0 AND 1 FOR VERSIN NUMBER AND DISCIPLINE
+C  READ SECTIONS 0 AND 1 FOR VERSION NUMBER AND DISCIPLINE
       IBREAD=MIN(LGRIB,LINMAX)
       CALL BAREAD(LUGB,LSKIP,IBREAD,LBREAD,CBREAD)
       IF(LBREAD.NE.IBREAD) THEN

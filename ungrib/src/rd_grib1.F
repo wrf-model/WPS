@@ -17,7 +17,7 @@
 !                 array (IUARR) where the UNIX File Descriptor values are     !
 !                 stored.                                                     !
 !       GRIBFLNM: File name to open, if it is not already open.               !
-!       IUARR   : Array to hold UNIX File descriptors retured from a C open   !
+!       IUARR   : Array to hold UNIX File descriptors returned from a C open  !
 !                 statement.  If the value of IUARR(IUNIT) is zero, then the  !
 !                 file GRIBFLNM must be opened, and the value of IUARR(IUNIT) !
 !                 becomes the UNIX File descriptor to read from.              !
@@ -579,7 +579,7 @@ SUBROUTINE rd_grib1(IUNIT, gribflnm, level, field, hdate,  &
     do ny=1,73
        np = npoints_acc(ny+1)-npoints_acc(ny) ! Number of points in this line.
        do nx=1,73
-          ! Calulate the x index (mj) of thinned array (real value)
+          ! Calculate the x index (mj) of thinned array (real value)
           mj = (nx-1.0)*(np-1.0)/(72.0)
 
           if (abs(mj - int(mj)) < 1.E-10) then

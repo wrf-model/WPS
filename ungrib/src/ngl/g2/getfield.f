@@ -43,11 +43,11 @@
 !     igdstmpl - Contains the data values for the specified Grid Definition
 !                Template ( NN=igds(5) ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Grid
-!                Defintion Template 3.NN
+!                Definition Template 3.NN
 !                A safe dimension for this array can be obtained in advance
 !                from maxvals(2), which is returned from subroutine gribinfo.
 !     igdslen  - Number of elements in igdstmpl().  i.e. number of entries
-!                in Grid Defintion Template 3.NN  ( NN=igds(5) ).
+!                in Grid Definition Template 3.NN  ( NN=igds(5) ).
 !     ideflist - (Used if igds(3) .ne. 0)  This array contains the
 !                number of grid points contained in each row ( or column ).
 !                (part of Section 3)
@@ -60,12 +60,12 @@
 !     ipdstmpl - Contains the data values for the specified Product Definition
 !                Template ( N=ipdsnum ).  Each element of this integer
 !                array contains an entry (in the order specified) of Product
-!                Defintion Template 4.N
+!                Definition Template 4.N
 !                A safe dimension for this array can be obtained in advance
 !                from maxvals(4), which is returned from subroutine gribinfo.
 !     ipdslen  - Number of elements in ipdstmpl().  i.e. number of entries
-!                in Product Defintion Template 4.N  ( N=ipdsnum ).
-!     coordlist- Array containg floating point values intended to document
+!                in Product Definition Template 4.N  ( N=ipdsnum ).
+!     coordlist- Array containing floating point values intended to document
 !                the vertical discretisation associated to model data
 !                on hybrid coordinate vertical levels.  (part of Section 4)
 !                The dimension of this array can be obtained in advance
@@ -76,7 +76,7 @@
 !     idrstmpl - Contains the data values for the specified Data Representation
 !                Template ( N=idrsnum ).  Each element of this integer
 !                array contains an entry (in the order specified) of Product
-!                Defintion Template 5.N
+!                Definition Template 5.N
 !                A safe dimension for this array can be obtained in advance
 !                from maxvals(6), which is returned from subroutine gribinfo.
 !     idrslen  - Number of elements in idrstmpl().  i.e. number of entries
@@ -378,9 +378,9 @@
 !     igdstmpl - Contains the data values for the specified Grid Definition
 !                Template ( NN=igds(5) ).  Each element of this integer 
 !                array contains an entry (in the order specified) of Grid
-!                Defintion Template 3.NN
+!                Definition Template 3.NN
 !     mapgridlen- Number of elements in igdstmpl().  i.e. number of entries
-!                in Grid Defintion Template 3.NN  ( NN=igds(5) ).
+!                in Grid Definition Template 3.NN  ( NN=igds(5) ).
 !     ideflist - (Used if igds(3) .ne. 0)  This array contains the
 !                number of grid points contained in each row ( or column ).
 !                (part of Section 3)
@@ -529,10 +529,10 @@
 !     ipdstmpl - Contains the data values for the specified Product Definition
 !                Template ( N=ipdsnum ).  Each element of this integer
 !                array contains an entry (in the order specified) of Product
-!                Defintion Template 4.N
+!                Definition Template 4.N
 !     mappdslen- Number of elements in ipdstmpl().  i.e. number of entries
-!                in Product Defintion Template 4.N  ( N=ipdsnum ).
-!     coordlist- Array containg floating point values intended to document
+!                in Product Definition Template 4.N  ( N=ipdsnum ).
+!     coordlist- Array containing floating point values intended to document
 !                the vertical discretisation associated to model data
 !                on hybrid coordinate vertical levels.  (part of Section 4)
 !     numcoord - number of values in array coordlist.

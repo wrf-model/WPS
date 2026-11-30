@@ -454,7 +454,7 @@ C                  LENGTH OF BDS IN BYTES
 C
 C                2.0   FORM THE BINARY DATA SECTION (BDS).
 C
-C                 CONCANTENATE ALL FIELDS FOR BDS
+C                 CONCATENATE ALL FIELDS FOR BDS
 C
 C                               BYTES 1-3
           CALL SBYTE (BDS11,LENBDS,0,24)
@@ -640,7 +640,7 @@ C     PRINT *,'NEXT ITERATION STARTS AT',ISTART
            GO TO 2200
        END IF
 C
-C                     LOOK FOR REPITITIONS OF A SINGLE VALUE
+C                     LOOK FOR REPETITIONS OF A SINGLE VALUE
        CALL FI7502 (IWORK,ISTART,NPTS,ISAME)
        IF (ISAME.GE.15) THEN
            KOUNT = KOUNT + 1
@@ -704,7 +704,7 @@ C  --------------------------------------------------------------
  4000 CONTINUE
 C     PRINT *,'THERE WERE ',ITER,' SECOND ORDER GROUPS'
 C     PRINT *,'THERE WERE ',KOUNT,' STRINGS OF CONSTANTS'
-C                 CONCANTENATE ALL FIELDS FOR BDS
+C                 CONCATENATE ALL FIELDS FOR BDS
 C
 C                   REMAINDER GOES INTO IPFLD
       IPTR  = 0
@@ -1053,7 +1053,7 @@ C                            SAVE SECOND ORDER VALUES OF THIS SEGMENT
           KPTR    = KPTR + KIN
  6000 CONTINUE
 C  =======================================================
-C                 CONCANTENATE ALL FIELDS FOR BDS
+C                 CONCATENATE ALL FIELDS FOR BDS
 C
 C                   REMAINDER GOES INTO IPFLD
       IPTR  = 0

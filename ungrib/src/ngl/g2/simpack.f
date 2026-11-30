@@ -5,7 +5,7 @@
 !   PRGMMR: Gilbert          ORG: W/NP11    DATE: 2000-06-21
 !
 ! ABSTRACT: This subroutine packs up a data field using a simple
-!   packing algorithm as defined in the GRIB2 documention.  It
+!   packing algorithm as defined in the GRIB2 documentation.  It
 !   also fills in GRIB2 Data Representation Template 5.0 with the
 !   appropriate values.
 !
@@ -101,7 +101,7 @@ C     real(8) :: rmin,rmax
         !
         if (nbits.eq.0.AND.idrstmpl(2).eq.0) then
            !
-           !  No binary scaling and calculate minumum number of 
+           !  No binary scaling and calculate minimum number of
            !  bits in which the data will fit.
            !
            imin=nint(rmin*dscale)
@@ -117,7 +117,7 @@ C     real(8) :: rmin,rmax
         elseif (nbits.ne.0.AND.idrstmpl(2).eq.0) then
            !
            !  Use minimum number of bits specified by user and
-           !  adjust binary scaling factor to accomodate data.
+           !  adjust binary scaling factor to accommodate data.
            !
            rmin=rmin*dscale
            rmax=rmax*dscale
@@ -131,7 +131,7 @@ C     real(8) :: rmin,rmax
            enddo
         elseif (nbits.eq.0.AND.idrstmpl(2).ne.0) then
            !
-           !  Use binary scaling factor and calculate minumum number of 
+           !  Use binary scaling factor and calculate minimum number of
            !  bits in which the data will fit.
            !
            rmin=rmin*dscale
@@ -145,7 +145,7 @@ C     real(8) :: rmin,rmax
            enddo
         elseif (nbits.ne.0.AND.idrstmpl(2).ne.0) then
            !
-           !  Use binary scaling factor and use minumum number of 
+           !  Use binary scaling factor and use minimum number of
            !  bits specified by user.   Dangerous - may loose
            !  information if binary scale factor and nbits not set
            !  properly by user.

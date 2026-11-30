@@ -976,7 +976,7 @@
 !     g2cat    - corresponding GRIB2 Category number
 !     g2num    - corresponding GRIB2 Parameter number within Category g2cat
 !
-! RETURNS:  ASCII Paramter Abbreviation
+! RETURNS:  ASCII Parameter Abbreviation
 !
 ! REMARKS: None
 !
