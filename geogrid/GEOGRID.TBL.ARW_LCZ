@@ -26,6 +26,8 @@ name=LANDUSEF
         dest_type = categorical
         z_dim_name = land_cat
         interp_option = cglc_modis_lcz:nearest_neighbor
+        interp_option = cglc_modis_lcz_glo500:nearest_neighbor
+        rel_path = cglc_modis_lcz_glo500:CGLC_MODIS_LCZ_glo500/
         rel_path = cglc_modis_lcz:CGLC_MODIS_LCZ_global/
 ===============================
 name=LANDUSEF
