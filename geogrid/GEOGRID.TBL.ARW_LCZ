@@ -26,7 +26,9 @@ name=LANDUSEF
         dest_type = categorical
         z_dim_name = land_cat
         interp_option = cglc_modis_lcz:nearest_neighbor
+        interp_option = urbfab_lcz2025:nearest_neighbor
         rel_path = cglc_modis_lcz:CGLC_MODIS_LCZ_global/
+        rel_path = urbfab_lcz2025:URBFAB_GLOBAL_LCZ_2025/
 ===============================
 name=LANDUSEF
         priority=1
